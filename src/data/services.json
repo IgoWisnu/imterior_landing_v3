@@ -1,0 +1,43 @@
+{
+  "services": [
+    {
+      "id": "residential-design",
+      "title": "Residential Design",
+      "description": "Transform your home into a personalized sanctuary. Our residential design service covers everything from concept development to final styling, ensuring every detail reflects your unique taste and lifestyle.",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
+      "features": [
+        "Space planning and layout optimization",
+        "Custom furniture selection",
+        "Color palette consultation",
+        "Lighting design",
+        "Accessorizing and styling"
+      ]
+    },
+    {
+      "id": "commercial-design",
+      "title": "Commercial Design",
+      "description": "Elevate your business space with designs that enhance productivity and impress clients. We create professional environments that align with your brand identity and business goals.",
+      "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80",
+      "features": [
+        "Office space optimization",
+        "Brand-aligned design concepts",
+        "Ergonomic workspace planning",
+        "Reception and lobby design",
+        "Conference room styling"
+      ]
+    },
+    {
+      "id": "consultation",
+      "title": "Design Consultation",
+      "description": "Get expert advice on your interior design projects. Our consultation service provides professional guidance on design decisions, product selection, and space optimization.",
+      "image": "https://images.unsplash.com/photo-1616109907244-898fdc3795d5?w=800&q=80",
+      "features": [
+        "One-on-one design advice",
+        "Product and material recommendations",
+        "Budget planning assistance",
+        "DIY design guidance",
+        "Virtual consultation options"
+      ]
+    }
+  ]
+}

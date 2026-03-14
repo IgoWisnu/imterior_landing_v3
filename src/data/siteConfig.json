@@ -1,0 +1,36 @@
+{
+  "site": {
+    "name": "Luxe Interiors",
+    "tagline": "Crafting Elegant Spaces, Timeless Designs",
+    "description": "We create beautiful, functional interior spaces that reflect your unique style and enhance your quality of life."
+  },
+  "colors": {
+    "primary": "#C4A484",
+    "secondary": "#A4907C",
+    "accent": "#8d7b68",
+    "background": "#FAF5EF",
+    "surface": "#F1DEC9",
+    "dark": "#1a1a1a"
+  },
+  "fonts": {
+    "heading": "Playfair Display",
+    "body": "Inter"
+  },
+  "contact": {
+    "email": "hello@luxeinteriors.com",
+    "phone": "+1 (555) 123-4567",
+    "address": "123 Design Avenue, Creative City, ST 12345",
+    "whatsapp": "+15551234567",
+    "social": {
+      "instagram": "https://instagram.com/luxeinteriors",
+      "facebook": "https://facebook.com/luxeinteriors",
+      "pinterest": "https://pinterest.com/luxeinteriors"
+    }
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Portfolio", "href": "/portfolio" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About Us", "href": "/about" }
+  ]
+}

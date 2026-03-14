@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "id": "residential",
+      "title": "Residential",
+      "description": "Creating warm, inviting homes that reflect your personality and lifestyle.",
+      "projects": [
+        {
+          "id": "res-1",
+          "title": "Modern Minimalist Living Room",
+          "description": "A clean, contemporary living space with neutral tones and natural light.",
+          "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+          "category": "residential"
+        },
+        {
+          "id": "res-2",
+          "title": "Luxury Master Bedroom",
+          "description": "An elegant bedroom sanctuary with plush textures and sophisticated lighting.",
+          "image": "https://images.unsplash.com/photo-1616594039964-40891a909d99?w=800&q=80",
+          "category": "residential"
+        },
+        {
+          "id": "res-3",
+          "title": "Contemporary Kitchen Design",
+          "description": "A sleek, functional kitchen with premium finishes and smart storage solutions.",
+          "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80",
+          "category": "residential"
+        },
+        {
+          "id": "res-4",
+          "title": "Cozy Reading Nook",
+          "description": "A intimate corner designed for relaxation with built-in shelving and soft lighting.",
+          "image": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=800&q=80",
+          "category": "residential"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "title": "Commercial",
+      "description": "Professional spaces that inspire productivity and impress clients.",
+      "projects": [
+        {
+          "id": "com-1",
+          "title": "Executive Office Suite",
+          "description": "A sophisticated office space combining functionality with executive elegance.",
+          "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+          "category": "commercial"
+        },
+        {
+          "id": "com-2",
+          "title": "Boutique Retail Store",
+          "description": "An inviting retail environment with strategic product displays and ambient lighting.",
+          "image": "https://images.unsplash.com/photo-1567449308146-188500207418?w=800&q=80",
+          "category": "commercial"
+        },
+        {
+          "id": "com-3",
+          "title": "Restaurant Interior",
+          "description": "A warm dining atmosphere with carefully curated decor and comfortable seating.",
+          "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+          "category": "commercial"
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "title": "Hospitality",
+      "description": "Creating memorable experiences through thoughtful hospitality design.",
+      "projects": [
+        {
+          "id": "hos-1",
+          "title": "Luxury Hotel Lobby",
+          "description": "A grand entrance that sets the tone for an exceptional guest experience.",
+          "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80",
+          "category": "hospitality"
+        },
+        {
+          "id": "hos-2",
+          "title": "Spa Retreat",
+          "description": "A serene wellness space designed for ultimate relaxation and rejuvenation.",
+          "image": "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&q=80",
+          "category": "hospitality"
+        }
+      ]
+    }
+  ]
+}

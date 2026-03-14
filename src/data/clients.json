@@ -1,0 +1,46 @@
+{
+  "clients": [
+    {
+      "id": "1",
+      "name": "The Anderson Family",
+      "location": "Beverly Hills, CA",
+      "project": "Luxury Home Renovation",
+      "testimonial": "Luxe Interiors transformed our house into a stunning home. Their attention to detail is unmatched."
+    },
+    {
+      "id": "2",
+      "name": "Meridian Tech Corp",
+      "location": "San Francisco, CA",
+      "project": "Corporate Office Design",
+      "testimonial": "Our new office space has boosted employee morale and impressed every client who visits."
+    },
+    {
+      "id": "3",
+      "name": "Serenity Spa & Wellness",
+      "location": "Miami, FL",
+      "project": "Spa Interior Design",
+      "testimonial": "The tranquil atmosphere they created perfectly reflects our brand's commitment to relaxation."
+    },
+    {
+      "id": "4",
+      "name": "Chef Marcus Williams",
+      "location": "New York, NY",
+      "project": "Restaurant Interior",
+      "testimonial": "The dining space they designed has become as famous as the food we serve."
+    },
+    {
+      "id": "5",
+      "name": "Grandview Hotel Group",
+      "location": "Chicago, IL",
+      "project": "Hotel Lobby Renovation",
+      "testimonial": "Our guests consistently comment on the beautiful, welcoming lobby design."
+    },
+    {
+      "id": "6",
+      "name": "Emma Thompson",
+      "location": "Austin, TX",
+      "project": "Apartment Styling",
+      "testimonial": "Working with Luxe Interiors was a dream. They understood my vision perfectly."
+    }
+  ]
+}
